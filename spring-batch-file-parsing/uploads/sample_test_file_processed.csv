@@ -1,0 +1,6 @@
+column1,column2,column3,isEmail
+Alice,Manager,alice@example.com,true
+Bob,bob@company.org,Sales,true
+Charlie,Engineer,charlie123,false
+Diana,HR,diana@domain.net,true
+Eve,Analyst,eve_data,false

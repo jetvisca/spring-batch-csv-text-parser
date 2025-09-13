@@ -1,0 +1,6 @@
+column1	column2	column3	hasEmail
+Alice	alice@example.com	Manager	true
+Bob	Sales	bob@company.org	true
+Charlie	charlie123	Engineer	false
+Diana	diana@domain.net	HR	true
+Eve	eve_data	Analyst	false
